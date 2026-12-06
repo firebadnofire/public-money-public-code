@@ -5,6 +5,7 @@ An ENG 101 classical argument essay advocating public release of newly developed
 ## Files
 
 - `Public Money Public Code - Final Draft.docx` — formatted final draft
+- `Public Money Public Code - Final Draft.pdf` - PDF form for browser view
 - `Public+Money+Public+Code+-+Classical+Argument+Outline.pdf` — essay outline
 - `RESEARCH.md` — research notes and sources
 - `DRAFT-REVIEW.md` — draft review
